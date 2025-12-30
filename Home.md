@@ -22,7 +22,7 @@
 
 # Where to go next:
 
-You can start learning one of those courses: [Java](https://github.com/muhamed-hassan/Foundation), [C#](https://github.com/muhamed-hassan/c-sharp-dev-foundation), or [JavaScript](https://github.com/muhamed-hassan/javascript-dev-foundation).
+You can start learning one of those courses: [Java](https://github.com/muhamed-hassan/java-dev-foundation), [C#](https://github.com/muhamed-hassan/c-sharp-dev-foundation), or [JavaScript](https://github.com/muhamed-hassan/javascript-dev-foundation).
 
 ***
 ***
