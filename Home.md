@@ -1,3 +1,7 @@
+![Mauna-Loa-Volcano-in-Hawaii-scaled](https://github.com/user-attachments/assets/3d8ff4ac-7e4c-42ac-a1b1-d03b316573c7)
+
+***
+
 # Prerequisites:
 
 * [Operating systems](https://github.com/muhamed-hassan/operating-systems)
