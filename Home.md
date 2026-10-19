@@ -4,7 +4,7 @@
 
 # Prerequisites:
 
-* [Operating systems](https://github.com/muhamed-hassan/operating-systems)
+* [Operating systems](https://github.com/muhamed-hassan/cs-foundation-for-software-developers/wiki#operating-systems)
 
 ***
 
